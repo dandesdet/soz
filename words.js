@@ -486,6 +486,56 @@ Uyni yigʻishtirdim|Я убрался дома|🏠|Дом|I tidied up the house
 Ovqat pishiryapman|Я готовлю еду|🍳|Дом|I'm cooking|4
 Axlatni chiqarib tashlang|Вынесите мусор|🚮|Дом|Take out the rubbish|4
 Choy ichib keting|Попейте чаю перед уходом|☕|Дом|Have some tea before you go|4
+benzin|бензин|⛽|Машина|petrol|2
+gʻildirak|колесо|🛞|Машина|wheel|2
+rul|руль|🚗|Машина|steering wheel|2
+yoʻl|дорога, путь|🛣️|Машина|road|2
+haydamoq|водить (машину)|🚙|Машина|to drive|2
+avtoturargoh|парковка, стоянка|🅿️|Машина|car park|3
+xavfsizlik kamari|ремень безопасности|🔒|Машина|seat belt|3
+Kamarni taqing|Пристегнитесь|🔗|Машина|Fasten your seat belt|3
+jarima|штраф|🧾|Машина|fine (penalty)|3
+tezlik|скорость|⏱️|Машина|speed|3
+Sekinroq haydang|Езжайте помедленнее|🐢|Машина|Drive slower, please|3
+haydovchilik guvohnomasi|водительские права|🪪|Машина|driving licence|4
+Shina teshildi|Пробило колесо|🛞|Машина|I've got a flat tyre|4
+Mashinani qayerga qoʻysam boʻladi?|Где можно поставить машину?|🅿️|Машина|Where can I park?|4
+Yoʻl yopiq|Дорога закрыта|🚧|Машина|The road is closed|4
+Moy almashtirish kerak|Нужно поменять масло|🛢️|Машина|The oil needs changing|4
+Benzin tugab qoldi|Закончился бензин|⛽|Машина|I've run out of petrol|4
+pochta|почта|🏤|Документы|post office|2
+xat|письмо|✉️|Документы|letter|2
+hujjat|документ|📄|Документы|document|2
+imzo|подпись|✍️|Документы|signature|2
+ruchka|ручка|🖊️|Документы|pen|2
+ariza|заявление|📝|Документы|application form|3
+nusxa|копия|📑|Документы|copy|3
+muhr|печать (штамп)|🔖|Документы|official stamp|3
+Shu yerga imzo qoʻying|Распишитесь здесь|✍️|Документы|Sign here|3
+Nusxa koʻchirib bering|Сделайте копию, пожалуйста|🖨️|Документы|Make a copy, please|3
+roʻyxatdan oʻtmoq|регистрироваться|📋|Документы|to register|4
+Qaysi hujjatlar kerak?|Какие документы нужны?|📂|Документы|Which documents are needed?|4
+Qaysi xonaga borishim kerak?|В какой кабинет мне идти?|🚪|Документы|Which room should I go to?|4
+Qachon tayyor boʻladi?|Когда будет готово?|⌛|Документы|When will it be ready?|4
+Ertaga qayta keling|Приходите снова завтра|📅|Документы|Come back tomorrow|4
+Pochta soat nechagacha ishlaydi?|До скольки работает почта?|🕔|Документы|Until what time is the post office open?|4
+baland|высокий|🦒|Внешность|tall|2
+past|низкий|🧍|Внешность|short (low)|2
+yosh|молодой|🧑|Внешность|young|2
+keksa|пожилой|👴|Внешность|elderly|2
+ozgʻin|худой|🧍‍♂️|Внешность|thin|2
+Yoshingiz nechada?|Сколько вам лет?|🎂|Знакомство|How old are you?|2
+mehribon|добрый, заботливый|🤗|Характер|kind, caring|3
+aqlli|умный|🧠|Характер|clever|3
+quvnoq|весёлый|😄|Характер|cheerful|3
+dangasa|ленивый|🛋️|Характер|lazy|3
+tirishqoq|старательный|📚|Характер|hard-working|3
+sabrli|терпеливый|🧘|Характер|patient|3
+tanish|знакомый|🙋|Люди|acquaintance|3
+U qanday odam?|Какой он (она) человек?|🤔|Характер|What kind of person is he/she?|4
+xushmuomala|вежливый, обходительный|🙇|Характер|courteous|4
+kamtar|скромный|☺️|Характер|modest|4
+Sizga oʻxshaydi|Похож на вас|👨‍👦|Внешность|He looks like you|4
 `;
 // Generated illustrations (from 5×5 sheets): uz word → file in gen/
 window.SOZ_GEN = {
@@ -954,7 +1004,55 @@ window.SOZ_GEN = {
  "Kir yuvdim": "gc9e3c3ced257.webp",
  "Ovqat pishiryapman": "gd2d3aa9fd257.webp",
  "Axlatni chiqarib tashlang": "gad4cb9d4d257.webp",
- "Choy ichib keting": "ga1accf87d257.webp"
+ "Choy ichib keting": "ga1accf87d257.webp",
+ "benzin": "g9ed145e76cd6.webp",
+ "gʻildirak": "g68f680f96cd6.webp",
+ "rul": "g50f2644c6cd6.webp",
+ "yoʻl": "gac9826796cd6.webp",
+ "haydamoq": "g7c53a3156cd6.webp",
+ "avtoturargoh": "g6ac333b36cd6.webp",
+ "xavfsizlik kamari": "g0c8a5b2d6cd6.webp",
+ "Kamarni taqing": "ga57d53186cd6.webp",
+ "jarima": "ga22aa2fa6cd6.webp",
+ "tezlik": "g4e6589f26cd6.webp",
+ "Sekinroq haydang": "g5656cf3a6cd6.webp",
+ "haydovchilik guvohnomasi": "gf61a8cba6cd6.webp",
+ "Shina teshildi": "gb971a0096cd6.webp",
+ "Mashinani qayerga qoʻysam boʻladi?": "g40fe88ff6cd6.webp",
+ "Yoʻl yopiq": "g8ec7acc46cd6.webp",
+ "Moy almashtirish kerak": "g661c1ed46cd6.webp",
+ "Benzin tugab qoldi": "g719ff8d36cd6.webp",
+ "xat": "g8769abe06cd6.webp",
+ "hujjat": "gc1c8a6d66cd6.webp",
+ "imzo": "g710297a06cd6.webp",
+ "ruchka": "g5370e08b6cd6.webp",
+ "ariza": "gbff2f80d6cd6.webp",
+ "nusxa": "g8d2d1be36cd6.webp",
+ "muhr": "g02ff3f1a6cd6.webp",
+ "Shu yerga imzo qoʻying": "gc403ab25665a.webp",
+ "Nusxa koʻchirib bering": "g919bd11f665a.webp",
+ "roʻyxatdan oʻtmoq": "g6067cede665a.webp",
+ "Qaysi hujjatlar kerak?": "g8e63206b665a.webp",
+ "Qaysi xonaga borishim kerak?": "ga1ba7e6f665a.webp",
+ "Qachon tayyor boʻladi?": "gce22fa00665a.webp",
+ "Ertaga qayta keling": "gb908fb8a665a.webp",
+ "baland": "gb5aacd55665a.webp",
+ "past": "g68e2d837665a.webp",
+ "yosh": "gdcfc7d28665a.webp",
+ "keksa": "gf7e7beda665a.webp",
+ "ozgʻin": "g9ce65f6c665a.webp",
+ "Yoshingiz nechada?": "ge341b7fc665a.webp",
+ "mehribon": "g23c1f702665a.webp",
+ "aqlli": "g3b3518c9665a.webp",
+ "quvnoq": "gcefa3272665a.webp",
+ "dangasa": "gbd9fd211665a.webp",
+ "tirishqoq": "gc3646dff665a.webp",
+ "sabrli": "g5a4feb14665a.webp",
+ "tanish": "g15d1712b665a.webp",
+ "U qanday odam?": "g0d773955665a.webp",
+ "xushmuomala": "gf0831f75665a.webp",
+ "kamtar": "g62422757665a.webp",
+ "Sizga oʻxshaydi": "g15f77f5b665a.webp"
 };
 // Same words in other languages, keyed by the uz word (same pictures, same order).
 window.SOZ_TR = {
@@ -1443,7 +1541,57 @@ window.SOZ_TR = {
   "Uyni yigʻishtirdim": "He ordenado la casa",
   "Ovqat pishiryapman": "Estoy cocinando",
   "Axlatni chiqarib tashlang": "Saque la basura",
-  "Choy ichib keting": "Tómese un té antes de irse"
+  "Choy ichib keting": "Tómese un té antes de irse",
+  "benzin": "la gasolina",
+  "gʻildirak": "la rueda",
+  "rul": "el volante",
+  "yoʻl": "la carretera",
+  "haydamoq": "conducir",
+  "avtoturargoh": "el aparcamiento",
+  "xavfsizlik kamari": "el cinturón de seguridad",
+  "Kamarni taqing": "Abróchese el cinturón",
+  "jarima": "la multa",
+  "tezlik": "la velocidad",
+  "Sekinroq haydang": "Conduzca más despacio",
+  "haydovchilik guvohnomasi": "el carné de conducir",
+  "Shina teshildi": "Se ha pinchado una rueda",
+  "Mashinani qayerga qoʻysam boʻladi?": "¿Dónde puedo aparcar?",
+  "Yoʻl yopiq": "La carretera está cortada",
+  "Moy almashtirish kerak": "Hay que cambiar el aceite",
+  "Benzin tugab qoldi": "Me he quedado sin gasolina",
+  "pochta": "el correo, la oficina de correos",
+  "xat": "la carta",
+  "hujjat": "el documento",
+  "imzo": "la firma",
+  "ruchka": "el bolígrafo",
+  "ariza": "la solicitud",
+  "nusxa": "la copia",
+  "muhr": "el sello",
+  "Shu yerga imzo qoʻying": "Firme aquí",
+  "Nusxa koʻchirib bering": "Hágame una copia, por favor",
+  "roʻyxatdan oʻtmoq": "registrarse",
+  "Qaysi hujjatlar kerak?": "¿Qué documentos hacen falta?",
+  "Qaysi xonaga borishim kerak?": "¿A qué despacho tengo que ir?",
+  "Qachon tayyor boʻladi?": "¿Cuándo estará listo?",
+  "Ertaga qayta keling": "Vuelva mañana",
+  "Pochta soat nechagacha ishlaydi?": "¿Hasta qué hora abre correos?",
+  "baland": "alto",
+  "past": "bajo",
+  "yosh": "joven",
+  "keksa": "mayor, anciano",
+  "ozgʻin": "delgado",
+  "Yoshingiz nechada?": "¿Cuántos años tiene?",
+  "mehribon": "cariñoso",
+  "aqlli": "listo, inteligente",
+  "quvnoq": "alegre",
+  "dangasa": "perezoso",
+  "tirishqoq": "trabajador",
+  "sabrli": "paciente",
+  "tanish": "el conocido",
+  "U qanday odam?": "¿Qué tal persona es?",
+  "xushmuomala": "educado, amable",
+  "kamtar": "modesto",
+  "Sizga oʻxshaydi": "Se parece a usted"
  },
  "en": {
   "Salom": "Hi!",
@@ -1930,7 +2078,57 @@ window.SOZ_TR = {
   "Uyni yigʻishtirdim": "I tidied up the house",
   "Ovqat pishiryapman": "I'm cooking",
   "Axlatni chiqarib tashlang": "Take out the rubbish",
-  "Choy ichib keting": "Have some tea before you go"
+  "Choy ichib keting": "Have some tea before you go",
+  "benzin": "petrol",
+  "gʻildirak": "wheel",
+  "rul": "steering wheel",
+  "yoʻl": "road",
+  "haydamoq": "to drive",
+  "avtoturargoh": "car park",
+  "xavfsizlik kamari": "seat belt",
+  "Kamarni taqing": "Fasten your seat belt",
+  "jarima": "fine",
+  "tezlik": "speed",
+  "Sekinroq haydang": "Please drive more slowly",
+  "haydovchilik guvohnomasi": "driving licence",
+  "Shina teshildi": "I've got a flat tyre",
+  "Mashinani qayerga qoʻysam boʻladi?": "Where can I park?",
+  "Yoʻl yopiq": "The road is closed",
+  "Moy almashtirish kerak": "The oil needs changing",
+  "Benzin tugab qoldi": "I've run out of petrol",
+  "pochta": "post office",
+  "xat": "letter",
+  "hujjat": "document",
+  "imzo": "signature",
+  "ruchka": "pen",
+  "ariza": "application",
+  "nusxa": "copy",
+  "muhr": "stamp",
+  "Shu yerga imzo qoʻying": "Sign here",
+  "Nusxa koʻchirib bering": "Could you make a copy, please?",
+  "roʻyxatdan oʻtmoq": "to register",
+  "Qaysi hujjatlar kerak?": "Which documents do I need?",
+  "Qaysi xonaga borishim kerak?": "Which room should I go to?",
+  "Qachon tayyor boʻladi?": "When will it be ready?",
+  "Ertaga qayta keling": "Come back tomorrow",
+  "Pochta soat nechagacha ishlaydi?": "What time does the post office close?",
+  "baland": "tall",
+  "past": "short",
+  "yosh": "young",
+  "keksa": "elderly",
+  "ozgʻin": "thin",
+  "Yoshingiz nechada?": "How old are you?",
+  "mehribon": "kind",
+  "aqlli": "clever",
+  "quvnoq": "cheerful",
+  "dangasa": "lazy",
+  "tirishqoq": "hard-working",
+  "sabrli": "patient",
+  "tanish": "acquaintance",
+  "U qanday odam?": "What's he/she like?",
+  "xushmuomala": "polite",
+  "kamtar": "modest",
+  "Sizga oʻxshaydi": "He looks like you"
  }
 };
 
