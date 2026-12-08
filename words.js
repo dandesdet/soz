@@ -2183,6 +2183,7 @@ window.SOZ_GEN_L = {
   "bayram": "es8f8f0281a743.webp",
   "oila": "es752dc191a743.webp",
   "shashlik": "es903c9082a743.webp",
-  "kort": "esb994fee4a743.webp"
+  "kort": "esb994fee4a743.webp",
+  "aut": "es131d5a3de3b1.webp"
  }
 };
