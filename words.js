@@ -536,6 +536,56 @@ U qanday odam?|Какой он (она) человек?|🤔|Характер|Wh
 xushmuomala|вежливый, обходительный|🙇|Характер|courteous|4
 kamtar|скромный|☺️|Характер|modest|4
 Sizga oʻxshaydi|Похож на вас|👨‍👦|Внешность|He looks like you|4
+it|собака|🐕|Животные||2
+mushuk|кошка|🐈|Животные||2
+ot|лошадь|🐎|Животные||2
+sigir|корова|🐄|Животные||2
+qoʻy|овца, баран|🐑|Животные|sheep|2
+qush|птица|🐦|Животные|bird|2
+baliq|рыба|🐟|Животные|fish|2
+eshak|осёл|🫏|Животные|donkey|2
+xoʻroz|петух|🐓|Животные|rooster|2
+daraxt|дерево|🌳|Природа|tree|2
+gul|цветок|🌸|Природа|flower|2
+daryo|река|🏞️|Природа|river|2
+koʻl|озеро|🏞️|Природа|lake|2
+bogʻ|сад, парк|🌳|Природа|garden, park|2
+tosh|камень|🪨|Природа|stone|2
+dala|поле|🌾|Природа|field|2
+yulduz|звезда|⭐|Природа|star|2
+til|язык|🗣️|Язык|language|3
+soʻz|слово|🔤|Язык|word|3
+Oʻzbek tilini oʻrganyapman|Я учу узбекский язык|📚|Язык|I'm learning Uzbek|3
+Bu soʻz nima degani?|Что значит это слово?|❓|Язык|What does this word mean?|3
+Oʻzbekcha qanday boʻladi?|Как это по-узбекски?|💬|Язык|How do you say it in Uzbek?|3
+Ozgina gapiraman|Немного говорю|🤏|Язык|I speak a little|3
+Xato qildim|Я ошибся|❌|Язык|I made a mistake|3
+Tarjima qilib bering|Переведите, пожалуйста|🔁|Язык|Please translate|3
+Uchrashamizmi?|Встретимся?|🤝|Планы|Shall we meet?|3
+Qachon boʻshsiz?|Когда вы свободны?|📅|Планы|When are you free?|3
+Soat beshda uchrashamiz|Встречаемся в пять часов|🕔|Планы|We meet at five|3
+Kechikmang|Не опаздывайте|⏰|Планы|Don't be late|3
+Men boʻshman|Я свободен|😌|Планы|I'm free|3
+Bugun bandman|Сегодня я занят|📵|Планы|I'm busy today|3
+Qayerda uchrashamiz?|Где встретимся?|📍|Планы|Where shall we meet?|3
+Rejangiz bormi?|У вас есть планы?|🗓️|Планы|Do you have plans?|3
+Biroz kechikaman|Я немного опоздаю|🏃|Планы|I'll be a bit late|3
+Wi-Fi paroli qanday?|Какой пароль от Wi-Fi?|📶|Интернет|What's the Wi-Fi password?|4
+Internet ishlamayapti|Интернет не работает|🌐|Интернет|The internet isn't working|4
+Telegramda yozing|Напишите в Телеграме|✈️|Интернет|Text me on Telegram|4
+Raqamimni yozib oling|Запишите мой номер|📱|Интернет|Write down my number|4
+Rasmni yuboring|Отправьте фото|🖼️|Интернет|Send the photo|4
+Telefonim oʻchib qoldi|У меня сел (выключился) телефон|🪫|Интернет|My phone died|4
+ilova|приложение (в телефоне)|📲|Интернет|app|4
+Taksi chaqirib bering|Вызовите, пожалуйста, такси|🚕|Такси|Please call a taxi|4
+Toshkent sizga yoqdimi?|Вам понравился Ташкент?|🏙️|Разговор|Did you like Tashkent?|4
+Qayerga borishni maslahat berasiz?|Куда посоветуете сходить?|🗺️|Разговор|Where would you recommend going?|4
+Odamlar juda mehmondoʻst|Люди очень гостеприимные|🤗|Разговор|People are very hospitable|4
+Menga oʻzbek taomlari yoqadi|Мне нравится узбекская кухня|🍲|Разговор|I like Uzbek food|4
+Uzr, xalaqit berdimmi?|Извините, я не помешал?|🙇|Разговор|Sorry, am I disturbing you?|4
+Boshqa safar|В другой раз|🔜|Планы|Another time|4
+Rejalar oʻzgardi|Планы изменились|🔄|Планы|Plans changed|4
+Fikringiz qanday?|Каково ваше мнение?|💭|Разговор|What do you think?|4
 `;
 // Generated illustrations (from 5×5 sheets): uz word → file in gen/
 window.SOZ_GEN = {
@@ -1052,7 +1102,56 @@ window.SOZ_GEN = {
  "U qanday odam?": "g0d773955665a.webp",
  "xushmuomala": "gf0831f75665a.webp",
  "kamtar": "g62422757665a.webp",
- "Sizga oʻxshaydi": "g15f77f5b665a.webp"
+ "Sizga oʻxshaydi": "g15f77f5b665a.webp",
+ "it": "g0d149b901059.webp",
+ "mushuk": "g0ac4085d1059.webp",
+ "ot": "g157735491059.webp",
+ "sigir": "g7d453b561059.webp",
+ "qoʻy": "ga2406f721059.webp",
+ "qush": "g894ebff41059.webp",
+ "baliq": "g51d17e7f1059.webp",
+ "eshak": "gc47827771059.webp",
+ "xoʻroz": "g1fc266eb1059.webp",
+ "daraxt": "gd5f8a3c61059.webp",
+ "gul": "g8fa849061059.webp",
+ "daryo": "g4e19ecb01059.webp",
+ "koʻl": "g65e5b2bc1059.webp",
+ "bogʻ": "g7f84e2181059.webp",
+ "tosh": "g5badc9951059.webp",
+ "dala": "ge429d2021059.webp",
+ "yulduz": "gfb48c5a61059.webp",
+ "til": "g5332c7881059.webp",
+ "Oʻzbek tilini oʻrganyapman": "gfb8f0c111059.webp",
+ "Bu soʻz nima degani?": "ga0275deb1059.webp",
+ "Oʻzbekcha qanday boʻladi?": "gf0e37bcc1059.webp",
+ "Ozgina gapiraman": "g419f0f621059.webp",
+ "Xato qildim": "gae5160771059.webp",
+ "Tarjima qilib bering": "gdb2a4a7c1059.webp",
+ "Uchrashamizmi?": "g8f3b27eeb368.webp",
+ "Qachon boʻshsiz?": "gd5cb6dd6b368.webp",
+ "Soat beshda uchrashamiz": "gaa20bdecb368.webp",
+ "Kechikmang": "g82c17be6b368.webp",
+ "Men boʻshman": "g5c9d62dab368.webp",
+ "Bugun bandman": "g5063023db368.webp",
+ "Qayerda uchrashamiz?": "gbf38122cb368.webp",
+ "Rejangiz bormi?": "gf105e6c3b368.webp",
+ "Biroz kechikaman": "g1a2301a6b368.webp",
+ "Wi-Fi paroli qanday?": "g238e24e9b368.webp",
+ "Internet ishlamayapti": "g62e8ccadb368.webp",
+ "Telegramda yozing": "gd11c617fb368.webp",
+ "Raqamimni yozib oling": "g0bec91cab368.webp",
+ "Rasmni yuboring": "g918f8640b368.webp",
+ "Telefonim oʻchib qoldi": "g9523c586b368.webp",
+ "ilova": "g12d62e5eb368.webp",
+ "Taksi chaqirib bering": "g5babe265b368.webp",
+ "Toshkent sizga yoqdimi?": "g8303a653b368.webp",
+ "Qayerga borishni maslahat berasiz?": "gfbca0a27b368.webp",
+ "Odamlar juda mehmondoʻst": "gc2d9ab08b368.webp",
+ "Menga oʻzbek taomlari yoqadi": "gd6754b95b368.webp",
+ "Uzr, xalaqit berdimmi?": "g2fbd7287b368.webp",
+ "Boshqa safar": "gac629f23b368.webp",
+ "Rejalar oʻzgardi": "g4ff5d036b368.webp",
+ "Fikringiz qanday?": "g66cb6f26b368.webp"
 };
 // Same words in other languages, keyed by the uz word (same pictures, same order).
 window.SOZ_TR = {
@@ -1591,7 +1690,57 @@ window.SOZ_TR = {
   "U qanday odam?": "¿Qué tal persona es?",
   "xushmuomala": "educado, amable",
   "kamtar": "modesto",
-  "Sizga oʻxshaydi": "Se parece a usted"
+  "Sizga oʻxshaydi": "Se parece a usted",
+  "it": "el perro",
+  "mushuk": "el gato",
+  "ot": "el caballo",
+  "sigir": "la vaca",
+  "qoʻy": "la oveja",
+  "qush": "el pájaro",
+  "baliq": "el pez, el pescado",
+  "eshak": "el burro",
+  "xoʻroz": "el gallo",
+  "daraxt": "el árbol",
+  "gul": "la flor",
+  "daryo": "el río",
+  "koʻl": "el lago",
+  "bogʻ": "el jardín, el parque",
+  "tosh": "la piedra",
+  "dala": "el campo",
+  "yulduz": "la estrella",
+  "til": "el idioma",
+  "soʻz": "la palabra",
+  "Oʻzbek tilini oʻrganyapman": "Estoy aprendiendo uzbeko",
+  "Bu soʻz nima degani?": "¿Qué significa esta palabra?",
+  "Oʻzbekcha qanday boʻladi?": "¿Cómo se dice en uzbeko?",
+  "Ozgina gapiraman": "Hablo un poco",
+  "Xato qildim": "Me equivoqué",
+  "Tarjima qilib bering": "¿Me lo traduce, por favor?",
+  "Uchrashamizmi?": "¿Quedamos?",
+  "Qachon boʻshsiz?": "¿Cuándo está libre?",
+  "Soat beshda uchrashamiz": "Nos vemos a las cinco",
+  "Kechikmang": "No llegue tarde",
+  "Men boʻshman": "Estoy libre",
+  "Bugun bandman": "Hoy estoy ocupado",
+  "Qayerda uchrashamiz?": "¿Dónde quedamos?",
+  "Rejangiz bormi?": "¿Tiene planes?",
+  "Biroz kechikaman": "Voy a llegar un poco tarde",
+  "Wi-Fi paroli qanday?": "¿Cuál es la contraseña del wifi?",
+  "Internet ishlamayapti": "No funciona internet",
+  "Telegramda yozing": "Escríbame por Telegram",
+  "Raqamimni yozib oling": "Apunte mi número",
+  "Rasmni yuboring": "Mándeme la foto",
+  "Telefonim oʻchib qoldi": "Se me apagó el móvil",
+  "ilova": "la aplicación",
+  "Taksi chaqirib bering": "¿Me pide un taxi, por favor?",
+  "Toshkent sizga yoqdimi?": "¿Le ha gustado Taskent?",
+  "Qayerga borishni maslahat berasiz?": "¿Adónde me recomienda ir?",
+  "Odamlar juda mehmondoʻst": "La gente es muy hospitalaria",
+  "Menga oʻzbek taomlari yoqadi": "Me gusta la comida uzbeka",
+  "Uzr, xalaqit berdimmi?": "Perdone, ¿le molesto?",
+  "Boshqa safar": "Otro día",
+  "Rejalar oʻzgardi": "Han cambiado los planes",
+  "Fikringiz qanday?": "¿Qué opina?"
  },
  "en": {
   "Salom": "Hi!",
@@ -2128,7 +2277,57 @@ window.SOZ_TR = {
   "U qanday odam?": "What's he/she like?",
   "xushmuomala": "polite",
   "kamtar": "modest",
-  "Sizga oʻxshaydi": "He looks like you"
+  "Sizga oʻxshaydi": "He looks like you",
+  "it": "dog",
+  "mushuk": "cat",
+  "ot": "horse",
+  "sigir": "cow",
+  "qoʻy": "sheep",
+  "qush": "bird",
+  "baliq": "fish",
+  "eshak": "donkey",
+  "xoʻroz": "rooster",
+  "daraxt": "tree",
+  "gul": "flower",
+  "daryo": "river",
+  "koʻl": "lake",
+  "bogʻ": "garden, park",
+  "tosh": "stone",
+  "dala": "field",
+  "yulduz": "star",
+  "til": "language",
+  "soʻz": "word",
+  "Oʻzbek tilini oʻrganyapman": "I'm learning Uzbek",
+  "Bu soʻz nima degani?": "What does this word mean?",
+  "Oʻzbekcha qanday boʻladi?": "How do you say it in Uzbek?",
+  "Ozgina gapiraman": "I speak a little",
+  "Xato qildim": "I made a mistake",
+  "Tarjima qilib bering": "Could you translate, please?",
+  "Uchrashamizmi?": "Shall we meet up?",
+  "Qachon boʻshsiz?": "When are you free?",
+  "Soat beshda uchrashamiz": "See you at five",
+  "Kechikmang": "Don't be late",
+  "Men boʻshman": "I'm free",
+  "Bugun bandman": "I'm busy today",
+  "Qayerda uchrashamiz?": "Where shall we meet?",
+  "Rejangiz bormi?": "Do you have any plans?",
+  "Biroz kechikaman": "I'll be a little late",
+  "Wi-Fi paroli qanday?": "What's the Wi-Fi password?",
+  "Internet ishlamayapti": "The internet isn't working",
+  "Telegramda yozing": "Message me on Telegram",
+  "Raqamimni yozib oling": "Write down my number",
+  "Rasmni yuboring": "Send me the photo",
+  "Telefonim oʻchib qoldi": "My phone died",
+  "ilova": "app",
+  "Taksi chaqirib bering": "Could you call me a taxi?",
+  "Toshkent sizga yoqdimi?": "Do you like Tashkent?",
+  "Qayerga borishni maslahat berasiz?": "Where would you recommend going?",
+  "Odamlar juda mehmondoʻst": "People are very hospitable",
+  "Menga oʻzbek taomlari yoqadi": "I like Uzbek food",
+  "Uzr, xalaqit berdimmi?": "Sorry, am I interrupting?",
+  "Boshqa safar": "Another time",
+  "Rejalar oʻzgardi": "Plans have changed",
+  "Fikringiz qanday?": "What do you think?"
  }
 };
 
