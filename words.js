@@ -907,7 +907,7 @@ window.SOZ_GEN = {
  "yonida": "g98c8e42c.webp",
  "roʻparasida": "ga68964d6.webp",
  "orqasida": "gbfe1f4f7.webp",
- "Adashib qoldim": "g22e28d22.webp",
+ "Adashib qoldim": "g22e28d22759b.webp",
  "kiyim": "g0586d9ad.webp",
  "koʻylak": "g68fae10c.webp",
  "shim": "geee66925.webp",
