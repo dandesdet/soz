@@ -586,6 +586,56 @@ Uzr, xalaqit berdimmi?|Извините, я не помешал?|🙇|Разго
 Boshqa safar|В другой раз|🔜|Планы|Another time|4
 Rejalar oʻzgardi|Планы изменились|🔄|Планы|Plans changed|4
 Fikringiz qanday?|Каково ваше мнение?|💭|Разговор|What do you think?|4
+dushanba|понедельник|📅|Время|Monday|2
+seshanba|вторник|📅|Время|Tuesday|2
+chorshanba|среда|📅|Время|Wednesday|2
+payshanba|четверг|📅|Время|Thursday|2
+juma|пятница|🕌|Время|Friday|2
+shanba|суббота|🛍️|Время|Saturday|2
+yakshanba|воскресенье|🛋️|Время|Sunday|2
+Bugun qaysi kun?|Какой сегодня день?|📆|Время|What day is it today?|2
+nonushta|завтрак|🍳|Еда|breakfast|2
+tushlik|обед|🍜|Еда|lunch|2
+kechki ovqat|ужин|🍽️|Еда|dinner|2
+har kuni|каждый день|🔁|Время|every day|2
+futbol|футбол|⚽|Спорт|football|2
+yugurmoq|бегать|🏃|Спорт|to run|2
+suzmoq|плавать|🏊|Спорт|to swim|2
+sochiq|полотенце|🛁|Гостиница|towel|2
+yostiq|подушка|🛏️|Гостиница|pillow|2
+sana|дата, число|🗓️|Время|date|3
+indinga|послезавтра|⏩|Время|the day after tomorrow|3
+tushdan keyin|после обеда, днём|🌤️|Время|in the afternoon|3
+sport zali|спортзал|🏋️|Спорт|gym|3
+basseyn|бассейн|🏊|Спорт|swimming pool|3
+mashq|упражнение, тренировка|💪|Спорт|exercise, practice|3
+jamoa|команда|👥|Спорт|team|3
+oʻyinchi|игрок|🧍|Спорт|player|3
+Har kuni yuguraman|Я бегаю каждый день|🏃|Спорт|I run every day|3
+Futbolni yaxshi koʻrasizmi?|Вы любите футбол?|⚽|Спорт|Do you like football?|3
+Boʻsh xona bormi?|Есть свободный номер?|🏨|Гостиница|Do you have a free room?|3
+bir kechaga|на одну ночь|🌙|Гостиница|for one night|3
+lekin|но|↔️|Связки|but|3
+chunki|потому что|💡|Связки|because|3
+hamma|все|👨‍👩‍👧‍👦|Связки|everyone|3
+doim|всегда|♾️|Связки|always|3
+Sport bilan shugʻullanasizmi?|Вы занимаетесь спортом?|🤸|Спорт|Do you do sports?|4
+Qaysi jamoaga muxlislik qilasiz?|За какую команду вы болеете?|📣|Спорт|Which team do you support?|4
+musobaqa|соревнование|🏆|Спорт|competition|4
+Har shanba tennis oʻynayman|Каждую субботу играю в теннис|🎾|Спорт|I play tennis every Saturday|4
+Xona band qilmoqchiman|Хочу забронировать номер|🏨|Гостиница|I'd like to book a room|4
+Narxga nonushta kiradimi?|Завтрак включён в цену?|🥐|Гостиница|Is breakfast included?|4
+Lift ishlamayapti|Лифт не работает|🛗|Гостиница|The lift isn't working|4
+Xonani tozalab bering|Уберите номер, пожалуйста|🧹|Гостиница|Please clean the room|4
+Soat nechada chiqishim kerak?|Во сколько мне нужно выехать?|🧳|Гостиница|What time is check-out?|4
+shuning uchun|поэтому|➡️|Связки|so, that's why|4
+agar|если|❓|Связки|if|4
+hali|ещё, пока (ещё не)|⏳|Связки|still, yet|4
+allaqachon|уже|✔️|Связки|already|4
+balki|может быть|🤔|Связки|maybe|4
+hech kim|никто|🚫|Связки|nobody|4
+hech narsa|ничего|📦|Связки|nothing|4
+hech qachon|никогда|⛔|Связки|never|4
 `;
 // Generated illustrations (from 5×5 sheets): uz word → file in gen/
 window.SOZ_GEN = {
@@ -1151,7 +1201,54 @@ window.SOZ_GEN = {
  "Uzr, xalaqit berdimmi?": "g2fbd7287b368.webp",
  "Boshqa safar": "gac629f23b368.webp",
  "Rejalar oʻzgardi": "g4ff5d036b368.webp",
- "Fikringiz qanday?": "g66cb6f26b368.webp"
+ "Fikringiz qanday?": "g66cb6f26b368.webp",
+ "dushanba": "ge843f7f6293b.webp",
+ "seshanba": "g5e661ca2293b.webp",
+ "chorshanba": "g585cad61293b.webp",
+ "payshanba": "gb60ca1d5293b.webp",
+ "juma": "g1d528266293b.webp",
+ "shanba": "g1277887a293b.webp",
+ "yakshanba": "g0ac1b252293b.webp",
+ "Bugun qaysi kun?": "g5990b510293b.webp",
+ "nonushta": "g6085119e293b.webp",
+ "tushlik": "gdcd643cb293b.webp",
+ "kechki ovqat": "g35e04fc2293b.webp",
+ "har kuni": "g96221ed5293b.webp",
+ "futbol": "g7b08b9eb293b.webp",
+ "yugurmoq": "gf291eaac293b.webp",
+ "suzmoq": "g528384f5293b.webp",
+ "sochiq": "g19fb5b21293b.webp",
+ "yostiq": "g4c8b5134293b.webp",
+ "sana": "gb8873a15293b.webp",
+ "indinga": "g296a164e293b.webp",
+ "tushdan keyin": "g38b9dce0293b.webp",
+ "sport zali": "ge21f4a5e293b.webp",
+ "basseyn": "gb64575a9293b.webp",
+ "mashq": "g298d3781293b.webp",
+ "jamoa": "gfa39b457293b.webp",
+ "oʻyinchi": "gfef08605293b.webp",
+ "Boʻsh xona bormi?": "g644e6132821e.webp",
+ "bir kechaga": "g7b3879ee821e.webp",
+ "lekin": "g6c753945821e.webp",
+ "chunki": "ge5285a6d821e.webp",
+ "hamma": "g5f11c314821e.webp",
+ "doim": "gae5b57f4821e.webp",
+ "Sport bilan shugʻullanasizmi?": "gdb7fd410821e.webp",
+ "Qaysi jamoaga muxlislik qilasiz?": "gbbd2f4c0821e.webp",
+ "musobaqa": "g90ff6ef7821e.webp",
+ "Har shanba tennis oʻynayman": "gfea3cc3a821e.webp",
+ "Xona band qilmoqchiman": "g75e2c037821e.webp",
+ "Narxga nonushta kiradimi?": "g1c422750821e.webp",
+ "Lift ishlamayapti": "ge4663549821e.webp",
+ "Xonani tozalab bering": "gaebe4adb821e.webp",
+ "shuning uchun": "ge2549c8b821e.webp",
+ "agar": "g03053c8c821e.webp",
+ "hali": "g67b77103821e.webp",
+ "allaqachon": "g365d176c821e.webp",
+ "balki": "g5584319f821e.webp",
+ "hech kim": "g0b19b455821e.webp",
+ "hech narsa": "gdb86c487821e.webp",
+ "hech qachon": "g0cdc3d2a821e.webp"
 };
 // Same words in other languages, keyed by the uz word (same pictures, same order).
 window.SOZ_TR = {
@@ -1740,7 +1837,57 @@ window.SOZ_TR = {
   "Uzr, xalaqit berdimmi?": "Perdone, ¿le molesto?",
   "Boshqa safar": "Otro día",
   "Rejalar oʻzgardi": "Han cambiado los planes",
-  "Fikringiz qanday?": "¿Qué opina?"
+  "Fikringiz qanday?": "¿Qué opina?",
+  "dushanba": "el lunes",
+  "seshanba": "el martes",
+  "chorshanba": "el miércoles",
+  "payshanba": "el jueves",
+  "juma": "el viernes",
+  "shanba": "el sábado",
+  "yakshanba": "el domingo",
+  "Bugun qaysi kun?": "¿Qué día es hoy?",
+  "nonushta": "el desayuno",
+  "tushlik": "la comida",
+  "kechki ovqat": "la cena",
+  "har kuni": "todos los días",
+  "futbol": "el fútbol",
+  "yugurmoq": "correr",
+  "suzmoq": "nadar",
+  "sochiq": "la toalla",
+  "yostiq": "la almohada",
+  "sana": "la fecha",
+  "indinga": "pasado mañana",
+  "tushdan keyin": "por la tarde",
+  "sport zali": "el gimnasio",
+  "basseyn": "la piscina",
+  "mashq": "el ejercicio",
+  "jamoa": "el equipo",
+  "oʻyinchi": "el jugador",
+  "Har kuni yuguraman": "Corro todos los días",
+  "Futbolni yaxshi koʻrasizmi?": "¿Le gusta el fútbol?",
+  "Boʻsh xona bormi?": "¿Tienen una habitación libre?",
+  "bir kechaga": "para una noche",
+  "lekin": "pero",
+  "chunki": "porque",
+  "hamma": "todos",
+  "doim": "siempre",
+  "Sport bilan shugʻullanasizmi?": "¿Hace deporte?",
+  "Qaysi jamoaga muxlislik qilasiz?": "¿De qué equipo es?",
+  "musobaqa": "la competición",
+  "Har shanba tennis oʻynayman": "Juego al tenis todos los sábados",
+  "Xona band qilmoqchiman": "Quisiera reservar una habitación",
+  "Narxga nonushta kiradimi?": "¿El desayuno está incluido?",
+  "Lift ishlamayapti": "El ascensor no funciona",
+  "Xonani tozalab bering": "Por favor, limpien la habitación",
+  "Soat nechada chiqishim kerak?": "¿A qué hora tengo que dejar la habitación?",
+  "shuning uchun": "por eso",
+  "agar": "si",
+  "hali": "todavía",
+  "allaqachon": "ya",
+  "balki": "quizás",
+  "hech kim": "nadie",
+  "hech narsa": "nada",
+  "hech qachon": "nunca"
  },
  "en": {
   "Salom": "Hi!",
@@ -2327,7 +2474,57 @@ window.SOZ_TR = {
   "Uzr, xalaqit berdimmi?": "Sorry, am I interrupting?",
   "Boshqa safar": "Another time",
   "Rejalar oʻzgardi": "Plans have changed",
-  "Fikringiz qanday?": "What do you think?"
+  "Fikringiz qanday?": "What do you think?",
+  "dushanba": "Monday",
+  "seshanba": "Tuesday",
+  "chorshanba": "Wednesday",
+  "payshanba": "Thursday",
+  "juma": "Friday",
+  "shanba": "Saturday",
+  "yakshanba": "Sunday",
+  "Bugun qaysi kun?": "What day is it today?",
+  "nonushta": "breakfast",
+  "tushlik": "lunch",
+  "kechki ovqat": "dinner",
+  "har kuni": "every day",
+  "futbol": "football",
+  "yugurmoq": "to run",
+  "suzmoq": "to swim",
+  "sochiq": "towel",
+  "yostiq": "pillow",
+  "sana": "date",
+  "indinga": "the day after tomorrow",
+  "tushdan keyin": "in the afternoon",
+  "sport zali": "gym",
+  "basseyn": "swimming pool",
+  "mashq": "exercise",
+  "jamoa": "team",
+  "oʻyinchi": "player",
+  "Har kuni yuguraman": "I run every day",
+  "Futbolni yaxshi koʻrasizmi?": "Do you like football?",
+  "Boʻsh xona bormi?": "Do you have a room available?",
+  "bir kechaga": "for one night",
+  "lekin": "but",
+  "chunki": "because",
+  "hamma": "everyone",
+  "doim": "always",
+  "Sport bilan shugʻullanasizmi?": "Do you do any sport?",
+  "Qaysi jamoaga muxlislik qilasiz?": "Which team do you support?",
+  "musobaqa": "competition",
+  "Har shanba tennis oʻynayman": "I play tennis every Saturday",
+  "Xona band qilmoqchiman": "I'd like to book a room",
+  "Narxga nonushta kiradimi?": "Is breakfast included?",
+  "Lift ishlamayapti": "The lift isn't working",
+  "Xonani tozalab bering": "Please clean the room",
+  "Soat nechada chiqishim kerak?": "What time do I have to check out?",
+  "shuning uchun": "so, that's why",
+  "agar": "if",
+  "hali": "still, yet",
+  "allaqachon": "already",
+  "balki": "maybe",
+  "hech kim": "nobody",
+  "hech narsa": "nothing",
+  "hech qachon": "never"
  }
 };
 
